@@ -1,0 +1,39 @@
+[04-+08-+2025 01:24:55] [DRY_RUN] Would do: sudo usermod -s '/bin/bash' 'rob'
+[04-+08-+2025 01:24:55] [DRY_RUN] Would create group: 'admin/lecturer'
+[04-+08-+2025 01:24:55] [DRY_RUN] Would set permissions 700 and ownership to 'rob: rob' for /home/rob
+[04-+08-+2025 01:24:55] [DRY_RUN] would create a project directory: /opt/projects/rob
+[04-+08-+2025 01:24:55] [DRY_RUN] Would set ownership to 'rob: rob' and permissions to 750 for /opt/projects/rob
+[04-+08-+2025 01:24:55] [DRY_RUN] Would do: sudo usermod -s '/bin/bash' 'ola'
+[04-+08-+2025 01:24:55] [DRY_RUN] Would create group: 'lecturer'
+[04-+08-+2025 01:24:55] [DRY_RUN] Would set permissions 700 and ownership to 'ola: ola' for /home/ola
+[04-+08-+2025 01:24:55] [DRY_RUN] would create a project directory: /opt/projects/ola
+[04-+08-+2025 01:24:55] [DRY_RUN] Would set ownership to 'ola: ola' and permissions to 750 for /opt/projects/ola
+[04-+08-+2025 01:24:55] [DRY_RUN] Would do: sudo usermod -s '/bin/bash' 'andy'
+[04-+08-+2025 01:24:55] [DRY_RUN] Would create group: 'student'
+[04-+08-+2025 01:24:55] [DRY_RUN] Would set permissions 700 and ownership to 'andy: andy' for /home/andy
+[04-+08-+2025 01:24:55] [DRY_RUN] would create a project directory: /opt/projects/andy
+[04-+08-+2025 01:24:55] [DRY_RUN] Would set ownership to 'andy: andy' and permissions to 750 for /opt/projects/andy
+[] [DRY_RUN] Would do: sudo usermod -s '/bin/bash' 'rob'
+[] [DRY_RUN] Would set permissions 700 and ownership to 'rob: rob' for /home/rob
+[] [DRY_RUN] would create a project directory: /opt/projects/rob
+[] [DRY_RUN] Would set ownership to 'rob:rob' and permissions to 750 for /opt/projects/rob
+[] [DRY_RUN] Would do: sudo usermod -s '/bin/bash' 'ola'
+[] [DRY_RUN] Would set permissions 700 and ownership to 'ola: ola' for /home/ola
+[] [DRY_RUN] would create a project directory: /opt/projects/ola
+[] [DRY_RUN] Would set ownership to 'ola:ola' and permissions to 750 for /opt/projects/ola
+[] [DRY_RUN] Would do: sudo usermod -s '/bin/bash' 'andy'
+[] [DRY_RUN] Would set permissions 700 and ownership to 'andy: andy' for /home/andy
+[] [DRY_RUN] would create a project directory: /opt/projects/andy
+[] [DRY_RUN] Would set ownership to 'andy:andy' and permissions to 750 for /opt/projects/andy
+[04-08-2025 01:39:35] [DRY_RUN] Would do: sudo usermod -s '/bin/bash' 'rob'
+[04-08-2025 01:39:35] [DRY_RUN] Would set permissions 700 and ownership to 'rob: rob' for /home/rob
+[04-08-2025 01:39:35] [DRY_RUN] would create a project directory: /opt/projects/rob
+[04-08-2025 01:39:35] [DRY_RUN] Would set ownership to 'rob:rob' and permissions to 750 for /opt/projects/rob
+[04-08-2025 01:39:35] [DRY_RUN] Would do: sudo usermod -s '/bin/bash' 'ola'
+[04-08-2025 01:39:35] [DRY_RUN] Would set permissions 700 and ownership to 'ola: ola' for /home/ola
+[04-08-2025 01:39:35] [DRY_RUN] would create a project directory: /opt/projects/ola
+[04-08-2025 01:39:35] [DRY_RUN] Would set ownership to 'ola:ola' and permissions to 750 for /opt/projects/ola
+[04-08-2025 01:39:35] [DRY_RUN] Would do: sudo usermod -s '/bin/bash' 'andy'
+[04-08-2025 01:39:35] [DRY_RUN] Would set permissions 700 and ownership to 'andy: andy' for /home/andy
+[04-08-2025 01:39:35] [DRY_RUN] would create a project directory: /opt/projects/andy
+[04-08-2025 01:39:35] [DRY_RUN] Would set ownership to 'andy:andy' and permissions to 750 for /opt/projects/andy
